@@ -246,3 +246,94 @@ footer {
         grid-template-columns: 1fr;
     }
 }
+
+.faq-list {
+    display: grid;
+    gap: 12px;
+}
+
+.faq-item {
+    background: var(--white, #fff);
+    border: 2px solid var(--ink, #121212);
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 4px 4px 0 var(--ink, #121212);
+}
+
+.faq-item summary {
+    list-style: none;
+    cursor: pointer;
+    padding: 14px 18px;
+    font-weight: 800;
+    font-size: 1.02rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    background: var(--white, #fff);
+}
+
+.faq-item summary::webkit-details-marker {
+    display: none;
+}
+
+.faq-item summary::after {
+    content: '+';
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 1.25rem;
+    font-weight: 700;
+    flex-shrink: 0;
+}
+
+.faq-item[open] summary {
+    background: var(--yellow, #ffe66d);
+    border-bottom: 2px solid var(--ink, #121212);
+}
+
+.faq-item[open] summary::after {
+    content: '-';
+}
+
+.faq-answer {
+    padding: 14px 18px;
+    font-weight: 500;
+    line-height: 1.6;
+}
+
+.join-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 14px;
+    margin: 16px 0 20px;
+}
+
+.join-step {
+    background: var(--white, #fff);
+    border: 2px solid var(--ink, #121212);
+    border-radius: 12px;
+    padding: 16px;
+    box-shadow: 4px 4px 0 var(--ink, #121212);
+}
+
+.step-num {
+    display: inline-block;
+    font-family: 'Jetbrains Mono', monospace;
+    font-weight: 700;
+    font-size: 0.85rem;
+    background: var(--yellow, #ffe66d);
+    border: 2px solid var(--ink, #121212);
+    border-radius: 8px;
+    padding: 2px 8px;
+    margin-bottom: 8px;
+}
+
+.join-step h3 {
+    margin: 4px 0 6px;
+    font-size: 1.15rem;
+}
+
+.join-step p {
+    font-size: 0.92rem;
+    line-height: 1.5;
+    margin: 0;
+}

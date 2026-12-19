@@ -337,3 +337,40 @@ footer {
     line-height: 1.5;
     margin: 0;
 }
+
+.meetup-card {
+    display: grid;
+    grid-template-columns: 1.2fr 1fr;
+    gap: 20px;
+    align-items: center;
+}
+
+.meetup-photo-wrap {
+    border: 2px solid var(--ink, #121212);
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 4px 4px 0 var(--ink, #121212);
+    background: var(--white, #fff);
+}
+
+.meetup-photo-wrap img {
+    display: block;
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+}
+
+.meetup-caption {
+    padding: 8px 12px;
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 0.78rem;
+    font-weight: 700;
+    border-top: 2px solid var(--ink, #121212);
+    background: var(--yellow, #ffe66d);
+}
+
+@media (max-width: 700px) {
+    .meetup-card {
+        grid-template-columns: 1fr;
+    }
+}
